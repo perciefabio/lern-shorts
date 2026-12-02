@@ -103,5 +103,12 @@
   "sub": "BWL II · 1.1",
   "src": "videos/1.1-surf-v2.mp4",
   "poster": "videos/1.1-surf-v2.jpg"
+ },
+ {
+  "id": "1.2-klopapier",
+  "title": "Das Klopapier-Chaos",
+  "sub": "BWL II · 1.2",
+  "src": "videos/1.2-klopapier-v2.mp4",
+  "poster": "videos/1.2-klopapier-v2.jpg"
  }
 ]
