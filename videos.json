@@ -89,5 +89,12 @@
   "sub": "BWL II · 1.1",
   "src": "videos/1.1-wichtel-v2.mp4",
   "poster": "videos/1.1-wichtel-v2.jpg"
+ },
+ {
+  "id": "1.1-feuerwerk",
+  "title": "10 000 Raketen, gebaut werden 8 000",
+  "sub": "BWL II · 1.1",
+  "src": "videos/1.1-feuerwerk-v2.mp4",
+  "poster": "videos/1.1-feuerwerk-v2.jpg"
  }
 ]
