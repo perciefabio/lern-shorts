@@ -26,5 +26,12 @@
   "sub": "BWL II · 2.2",
   "src": "videos/2.2-zeitmaschine-v2.mp4",
   "poster": "videos/2.2-zeitmaschine-v2.jpg"
+ },
+ {
+  "id": "2.2-burg",
+  "title": "Die belagerte Burg",
+  "sub": "BWL II · 2.2",
+  "src": "videos/2.2-burg-v2.mp4",
+  "poster": "videos/2.2-burg-v2.jpg"
  }
 ]
