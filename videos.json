@@ -47,5 +47,12 @@
   "sub": "BWL II · 2.3",
   "src": "videos/2.3-piraten-v2.mp4",
   "poster": "videos/2.3-piraten-v2.jpg"
+ },
+ {
+  "id": "3.2-sneaker",
+  "title": "Sneaker aus der Wüste",
+  "sub": "BWL II · 3.2",
+  "src": "videos/3.2-sneaker-v2.mp4",
+  "poster": "videos/3.2-sneaker-v2.jpg"
  }
 ]
