@@ -61,5 +61,12 @@
   "sub": "BWL II · 4.1",
   "src": "videos/4.1-taco-v2.mp4",
   "poster": "videos/4.1-taco-v2.jpg"
+ },
+ {
+  "id": "5.1-sturm",
+  "title": "Personalbüro im Sturm",
+  "sub": "BWL II · 5.1",
+  "src": "videos/5.1-sturm-v2.mp4",
+  "poster": "videos/5.1-sturm-v2.jpg"
  }
 ]
