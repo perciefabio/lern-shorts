@@ -40,5 +40,12 @@
   "sub": "BWL II · 2.3",
   "src": "videos/2.3-kaese-v2.mp4",
   "poster": "videos/2.3-kaese-v2.jpg"
+ },
+ {
+  "id": "2.3-piraten",
+  "title": "Rosa und die drei Truhen",
+  "sub": "BWL II · 2.3",
+  "src": "videos/2.3-piraten-v2.mp4",
+  "poster": "videos/2.3-piraten-v2.jpg"
  }
 ]
