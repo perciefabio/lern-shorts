@@ -76,7 +76,7 @@ let st=load(); st.seen=st.seen||{}; st.res=st.res||{};
 let list=[],order=[],cur=-1,started=false;
 const feed=document.getElementById('feed');
 const V=document.createElement('video');
-V.playsInline=true;V.setAttribute('playsinline','');V.setAttribute('webkit-playsinline','');V.preload='auto';
+V.playsInline=true;V.setAttribute('playsinline','');V.setAttribute('webkit-playsinline','');V.preload='auto';V.loop=true;
 
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function buildOrder(){
@@ -140,8 +140,7 @@ V.addEventListener('play',()=>slideEl(cur)&&slideEl(cur).classList.remove('pause
 V.addEventListener('pause',()=>{if(!V.ended&&slideEl(cur))slideEl(cur).classList.add('paused')});
 V.addEventListener('ended',()=>{
   const v=order[cur],s=slideEl(cur);markSeen(v);
-  if(v.quiz&&!s.querySelector('.quiz')) showQuiz(v,s);
-  else if(!v.quiz){V.currentTime=0;V.play().catch(()=>{});} // ohne Quiz: Loop wie TikTok
+  V.currentTime=0;V.play().catch(()=>{}); // Loop wie TikTok
 });
 function showQuiz(v,s){
   const q=document.createElement('div');q.className='quiz';
@@ -193,7 +192,7 @@ document.getElementById('go').onclick=()=>{
 const sheet=document.getElementById('sheet');
 document.getElementById('menu').onclick=()=>{
   const n=list.filter(v=>!st.seen[v.id]).length,ok=list.filter(v=>st.res[v.id]==='ok').length,ag=list.filter(v=>st.res[v.id]==='again').length;
-  document.getElementById('stat').textContent=`${list.length} Videos · ${n} neu · ${ok} sitzt · ${ag} nochmal`;
+  document.getElementById('stat').textContent=`${list.length} Videos · ${n} neu · ${list.length-n} gesehen`;
   sheet.classList.add('open');V.pause();
 };
 document.getElementById('close').onclick=()=>sheet.classList.remove('open');
