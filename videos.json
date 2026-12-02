@@ -75,5 +75,16 @@
    "q": "Aus welchen drei Bestandteilen setzen sich die Beschaffungskosten zusammen?",
    "a": "Beschaffungskosten = <b>Einkaufsvolumen + Bestellkosten + Lagerhaltungskosten</b>. Das Einkaufsvolumen ist der an den Lieferanten zu zahlende Rechnungsbetrag (Preis je Mengeneinheit × Gesamtmenge)."
   }
+ },
+ {
+  "id": "3.2-sneaker",
+  "title": "Sneaker aus der Wüste",
+  "sub": "BWL II · 3.2",
+  "src": "videos/3.2-sneaker.mp4",
+  "poster": "videos/3.2-sneaker.jpg",
+  "quiz": {
+   "q": "Nach welchen drei Aspekten lassen sich Produktionsverfahren unterscheiden?",
+   "a": "Nach der <b>Anzahl der produzierten Produkte</b> (Einzel- bis Massenfertigung), nach der <b>Organisation</b> des Produktionsprozesses (Fließ- oder Werkstattfertigung) und nach der <b>Ortsunabhängigkeit</b> des Produktionsprozesses."
+  }
  }
 ]
