@@ -53,5 +53,27 @@
    "q": "Wann sollte eine Vorratsbeschaffung gewählt werden, und welche Vorteile bietet das Lager?",
    "a": "Wenn sich <b>Materialbeschaffung und Materialverbrauch nicht exakt aufeinander abstimmen lassen</b> oder dies zu <b>unverhältnismäßigen Kosten</b> führen würde. Vorteile: <b>schnelle, unkomplizierte und sichere</b> Versorgung der Produktion, <b>Ausgleich von Schwankungen</b> im Materialfluss, <b>geringere Versorgungsrisiken</b>, man kann auf <b>sinkende Preise warten</b>."
   }
+ },
+ {
+  "id": "2.3-kaese",
+  "title": "Heidis teurer Käse",
+  "sub": "BWL II · 2.3",
+  "src": "videos/2.3-kaese.mp4",
+  "poster": "videos/2.3-kaese.jpg",
+  "quiz": {
+   "q": "Wie berechnest du den Lagerzinssatz? Nenne beide Schreibweisen.",
+   "a": "Lagerzinssatz = <b>Bankzinssatz × durchschnittliche Lagerdauer : 360</b> oder Lagerzinssatz = <b>Bankzinssatz : Umschlagshäufigkeit</b>. Beispiel: 5 % × 120 : 360 = <b>1,67 %</b>."
+  }
+ },
+ {
+  "id": "2.3-piraten",
+  "title": "Rosa und die drei Truhen",
+  "sub": "BWL II · 2.3",
+  "src": "videos/2.3-piraten.mp4",
+  "poster": "videos/2.3-piraten.jpg",
+  "quiz": {
+   "q": "Aus welchen drei Bestandteilen setzen sich die Beschaffungskosten zusammen?",
+   "a": "Beschaffungskosten = <b>Einkaufsvolumen + Bestellkosten + Lagerhaltungskosten</b>. Das Einkaufsvolumen ist der an den Lieferanten zu zahlende Rechnungsbetrag (Preis je Mengeneinheit × Gesamtmenge)."
+  }
  }
 ]
