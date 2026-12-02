@@ -1,0 +1,31 @@
+[
+  {
+    "id": "3.1-stoffe",
+    "title": "Betriebsstoffe oder Hilfsstoffe?",
+    "sub": "BWL II · 3.1",
+    "src": "videos/3.1-stoffe.mp4",
+    "poster": "videos/3.1-stoffe.jpg",
+    "quiz": {
+      "q": "Was sind Betriebsstoffe? Nenne drei Beispiele.",
+      "a": "Betriebsstoffe gehören zu den <b>Betriebsmitteln</b> und sind <b>Verbrauchsfaktoren</b>: Sie gehen beim erstmaligen Einsatz im Produktionsprozess unter, ohne Bestandteil des Produkts zu werden. Beispiele: <b>Energie, Schmierstoffe, Kühl- und Reinigungsmittel</b>."
+    }
+  },
+  {
+    "id": "test-1",
+    "title": "Testvideo 1",
+    "sub": "Test",
+    "src": "videos/test-1.mp4",
+    "poster": "videos/test-1.jpg",
+    "quiz": {
+      "q": "Testfrage: In welche Richtung wischst du zum nächsten Video?",
+      "a": "Nach <b>oben</b>."
+    }
+  },
+  {
+    "id": "test-2",
+    "title": "Testvideo 2",
+    "sub": "Test",
+    "src": "videos/test-2.mp4",
+    "poster": "videos/test-2.jpg"
+  }
+]

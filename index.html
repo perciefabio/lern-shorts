@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lern-Shorts</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lern-Shorts">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{--ink:#241726;--skin:#ffe2c2;--ok:#3ecf8e;--again:#ffb547;--fg:#fff;--dim:rgba(255,255,255,.7)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#000;color:var(--fg);font:16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;overscroll-behavior:none}
+#feed{position:fixed;inset:0;overflow-y:scroll;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#feed::-webkit-scrollbar{display:none}
+.slide{position:relative;height:100%;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:#000 center/contain no-repeat}
+.slide video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.meta{position:absolute;left:0;right:0;bottom:0;padding:60px 16px calc(18px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(0,0,0,.65));pointer-events:none}
+.meta .sub{font-size:13px;color:var(--dim);letter-spacing:.02em}
+.meta .t{font-size:17px;font-weight:700;margin-top:2px}
+.meta .badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;margin-left:6px;vertical-align:2px;background:rgba(255,255,255,.2)}
+.meta .badge.new{background:var(--ok);color:#002b18}
+.meta .badge.again{background:var(--again);color:#3a2300}
+.bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.15)}
+.bar i{display:block;height:100%;width:0;background:#fff}
+.paused::after{content:"";position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/44px no-repeat;pointer-events:none}
+#top{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;background:linear-gradient(rgba(0,0,0,.55),transparent);font-size:13px;color:var(--dim)}
+#top button{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:99px;padding:6px 12px;font:600 13px/1 inherit;font-family:inherit}
+#off{font-variant-numeric:tabular-nums}
+.quiz{position:absolute;left:12px;right:12px;bottom:calc(90px + env(safe-area-inset-bottom));z-index:3;background:rgba(20,14,22,.92);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.quiz .k{font-size:12px;color:var(--skin);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.quiz .q{font-size:17px;font-weight:700;margin:6px 0 12px}
+.quiz .a{font-size:15px;color:#eee;margin:0 0 14px;display:none}
+.quiz.show .a{display:block}
+.quiz .row{display:flex;gap:10px}
+.quiz button{flex:1;border:0;border-radius:12px;padding:13px 10px;font:700 15px/1 inherit;font-family:inherit;color:#111}
+.quiz .reveal{background:#fff}
+.quiz .ok{background:var(--ok)}
+.quiz .again{background:var(--again)}
+.quiz .r2{display:none}.quiz.show .r1{display:none}.quiz.show .r2{display:flex}
+.quiz .hint{font-size:12px;color:var(--dim);text-align:center;margin-top:10px}
+#start,#sheet{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;background:rgba(0,0,0,.82);text-align:center}
+#start h1{margin:0;font-size:28px}
+#start p{margin:0;color:var(--dim);max-width:30ch}
+#start .go{width:96px;height:96px;border-radius:50%;background:var(--skin) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23241726' d='M8 5v14l11-7z'/%3E%3C/svg%3E") 55% 50%/52px no-repeat;border:0}
+#sheet{display:none;justify-content:flex-end;padding:0;background:rgba(0,0,0,.5)}
+#sheet.open{display:flex}
+#sheet .box{width:100%;max-width:520px;background:#1b151d;border-radius:20px 20px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom));text-align:left}
+#sheet h2{margin:0 0 6px;font-size:18px}
+#sheet .stat{color:var(--dim);font-size:14px;margin-bottom:14px}
+#sheet button{display:block;width:100%;margin-top:10px;border:0;border-radius:12px;padding:14px;font:600 15px/1 inherit;font-family:inherit;background:#2d2430;color:#fff}
+#sheet button.warn{color:#ff8a8a}
+.end{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px}
+.end h2{margin:0;font-size:24px}.end p{margin:0;color:var(--dim)}
+.end button{border:0;border-radius:12px;padding:14px 20px;font:700 15px/1 inherit;font-family:inherit;background:var(--skin);color:var(--ink)}
+</style>
+</head>
+<body>
+<div id="top"><span id="cnt"></span><span><span id="off"></span> <button id="menu" aria-label="Menü">•••</button></span></div>
+<div id="feed"></div>
+<div id="start"><h1>Lern-Shorts</h1><p id="startinfo">Lädt …</p><button class="go" id="go" aria-label="Start"></button></div>
+<div id="sheet"><div class="box"><h2>Lern-Shorts</h2><div class="stat" id="stat"></div>
+<button id="reshuffle">Neu mischen</button>
+<button id="resetseen" class="warn">„Gesehen“ zurücksetzen</button>
+<button id="close">Schließen</button></div></div>
+<script>
+const LS='lernshorts.v1';
+const VC='lernshorts-videos';
+function load(){try{return JSON.parse(localStorage.getItem(LS))||{}}catch(e){return {}}}
+function save(){try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}
+let st=load(); st.seen=st.seen||{}; st.res=st.res||{};
+let list=[],order=[],cur=-1,started=false;
+const feed=document.getElementById('feed');
+const V=document.createElement('video');
+V.playsInline=true;V.setAttribute('playsinline','');V.setAttribute('webkit-playsinline','');V.preload='auto';
+
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function buildOrder(){
+  // 1. ungesehen, 2. "nochmal", 3. gesehen ohne Bewertung, 4. "sitzt" — jeweils zufällig
+  const g={neu:[],again:[],seen:[],ok:[]};
+  for(const v of list){
+    if(!st.seen[v.id]) g.neu.push(v);
+    else if(st.res[v.id]==='again') g.again.push(v);
+    else if(st.res[v.id]==='ok') g.ok.push(v);
+    else g.seen.push(v);
+  }
+  // gesehene: die am längsten nicht gesehenen zuerst, aber leicht gemischt
+  const old=a=>shuffle(a).sort((x,y)=>(st.seen[x.id]||0)-(st.seen[y.id]||0));
+  return [...shuffle(g.neu),...shuffle(g.again),...old(g.seen),...old(g.ok)];
+}
+function badge(v){
+  if(!st.seen[v.id]) return '<span class="badge new">neu</span>';
+  if(st.res[v.id]==='again') return '<span class="badge again">nochmal</span>';
+  if(st.res[v.id]==='ok') return '<span class="badge">sitzt</span>';
+  return '<span class="badge">gesehen</span>';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+  feed.innerHTML='';
+  order.forEach((v,i)=>{
+    const s=document.createElement('section');s.className='slide';s.dataset.i=i;
+    if(v.poster) s.style.backgroundImage=`url("${v.poster}")`;
+    s.innerHTML=`<div class="meta"><div class="sub">${esc(v.sub||'')}</div><div class="t">${esc(v.title)}${badge(v)}</div></div><div class="bar"><i></i></div>`;
+    s.addEventListener('click',e=>{if(e.target.closest('.quiz'))return; if(+s.dataset.i!==cur)return; if(V.paused){V.play().catch(()=>{});}else V.pause();});
+    feed.appendChild(s);
+  });
+  const e=document.createElement('section');e.className='slide end';
+  e.innerHTML='<h2>Alles durch 🎉</h2><p>Du hast jedes Video gesehen. Neue kommen automatisch dazu.</p><button>Nochmal mischen</button>';
+  e.querySelector('button').onclick=()=>{order=buildOrder();render();feed.scrollTo(0,0);activate(0)};
+  feed.appendChild(e);
+  updCount();
+}
+function updCount(){
+  const n=list.filter(v=>!st.seen[v.id]).length;
+  document.getElementById('cnt').textContent=`${n} neu · ${list.length-n} gesehen`;
+}
+function slideEl(i){return feed.children[i]}
+function activate(i){
+  if(i===cur&&V.parentNode===slideEl(i))return;
+  cur=i;const s=slideEl(i);
+  V.pause();
+  document.querySelectorAll('.slide.paused').forEach(x=>x.classList.remove('paused'));
+  if(!order[i]){V.removeAttribute('src');V.load();V.remove();return}
+  const v=order[i];
+  s.insertBefore(V,s.firstChild);
+  V.src=v.src;V.currentTime=0;
+  if(started) V.play().catch(()=>s.classList.add('paused'));
+}
+function markSeen(v){const first=!st.seen[v.id];st.seen[v.id]=Date.now();save();if(first){updCount();const s=slideEl(cur);if(s&&order[cur]===v)s.querySelector('.t').innerHTML=esc(v.title)+badge(v);}}
+V.addEventListener('timeupdate',()=>{
+  const s=slideEl(cur);if(!s||!V.duration)return;
+  s.querySelector('.bar i').style.width=(V.currentTime/V.duration*100)+'%';
+  if(V.currentTime/V.duration>0.7) markSeen(order[cur]);
+});
+V.addEventListener('play',()=>slideEl(cur)&&slideEl(cur).classList.remove('paused'));
+V.addEventListener('pause',()=>{if(!V.ended&&slideEl(cur))slideEl(cur).classList.add('paused')});
+V.addEventListener('ended',()=>{
+  const v=order[cur],s=slideEl(cur);markSeen(v);
+  if(v.quiz&&!s.querySelector('.quiz')) showQuiz(v,s);
+  else if(!v.quiz){V.currentTime=0;V.play().catch(()=>{});} // ohne Quiz: Loop wie TikTok
+});
+function showQuiz(v,s){
+  const q=document.createElement('div');q.className='quiz';
+  q.innerHTML=`<div class="k">Abfrage</div><div class="q">${esc(v.quiz.q)}</div><div class="a">${v.quiz.a}</div>
+  <div class="row r1"><button class="reveal">Antwort zeigen</button></div>
+  <div class="row r2"><button class="again">↺ Nochmal</button><button class="ok">✓ Sitzt</button></div>
+  <div class="hint">Erst laut antworten, dann aufdecken</div>`;
+  q.querySelector('.reveal').onclick=()=>q.classList.add('show');
+  const set=r=>{st.res[v.id]=r;save();s.querySelector('.t').innerHTML=esc(v.title)+badge(v);q.remove();
+    const nx=slideEl(cur+1);if(nx)nx.scrollIntoView({behavior:'smooth'});};
+  q.querySelector('.ok').onclick=()=>set('ok');
+  q.querySelector('.again').onclick=()=>set('again');
+  s.appendChild(q);
+}
+// aktives Video = das, was gerade den Bildschirm füllt
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>0.6)activate(+e.target.dataset.i||[...feed.children].indexOf(e.target))}},{root:feed,threshold:[0.6]});
+function observe(){[...feed.children].forEach((c,i)=>{c.dataset.i=i;io.observe(c)})}
+
+// Offline-Speicher: alle Videos einmal komplett in den Cache laden
+async function offline(){
+  const el=document.getElementById('off');
+  if(!('caches' in window)){el.textContent='';return}
+  try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();}catch(e){}
+  const c=await caches.open(VC);let done=0;
+  const urls=list.map(v=>new URL(v.src,location.href).href).concat(list.filter(v=>v.poster).map(v=>new URL(v.poster,location.href).href));
+  for(const u of urls){ if(await c.match(u)) done++; }
+  const show=()=>{el.textContent=done>=urls.length?'✓ offline':`⇣ ${done}/${urls.length}`};show();
+  for(const u of urls){
+    if(await c.match(u))continue;
+    try{const r=await fetch(u,{cache:'no-store'});if(r.ok&&r.status===200){await c.put(u,r);done++;show();}}catch(e){}
+  }
+  // entfernte Videos aus dem Cache löschen
+  for(const k of await c.keys()){if(!urls.includes(k.url))c.delete(k);}
+  show();
+}
+
+async function init(){
+  try{const r=await fetch('videos.json',{cache:'no-cache'});list=await r.json();}
+  catch(e){list=[]}
+  order=buildOrder();render();observe();
+  const n=list.filter(v=>!st.seen[v.id]).length;
+  document.getElementById('startinfo').textContent=n?`${n} neue${n===1?'s':''} Video${n===1?'':'s'} · zufällig gemischt`:'Alles gesehen · tippen zum Wiederholen';
+  offline();
+}
+document.getElementById('go').onclick=()=>{
+  started=true;document.getElementById('start').remove();
+  if(cur<0)activate(0); V.play().catch(()=>slideEl(cur)&&slideEl(cur).classList.add('paused'));
+};
+const sheet=document.getElementById('sheet');
+document.getElementById('menu').onclick=()=>{
+  const n=list.filter(v=>!st.seen[v.id]).length,ok=list.filter(v=>st.res[v.id]==='ok').length,ag=list.filter(v=>st.res[v.id]==='again').length;
+  document.getElementById('stat').textContent=`${list.length} Videos · ${n} neu · ${ok} sitzt · ${ag} nochmal`;
+  sheet.classList.add('open');V.pause();
+};
+document.getElementById('close').onclick=()=>sheet.classList.remove('open');
+sheet.onclick=e=>{if(e.target===sheet)sheet.classList.remove('open')};
+document.getElementById('reshuffle').onclick=()=>{sheet.classList.remove('open');cur=-1;order=buildOrder();render();observe();feed.scrollTo(0,0);activate(0)};
+document.getElementById('resetseen').onclick=function(){
+  if(this.dataset.c!=='1'){this.dataset.c='1';this.textContent='Wirklich zurücksetzen? Nochmal tippen';return}
+  st={seen:{},res:{}};save();this.dataset.c='';this.textContent='„Gesehen“ zurücksetzen';
+  sheet.classList.remove('open');cur=-1;order=buildOrder();render();observe();feed.scrollTo(0,0);activate(0);
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)V.pause()});
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+init();
+</script>
+</body>
+</html>
