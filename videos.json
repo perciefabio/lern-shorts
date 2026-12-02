@@ -19,5 +19,12 @@
   "sub": "BWL II · 2.2",
   "src": "videos/2.2-rakete-v2.mp4",
   "poster": "videos/2.2-rakete-v2.jpg"
+ },
+ {
+  "id": "2.2-zeitmaschine",
+  "title": "Ein Teil, kein Lager",
+  "sub": "BWL II · 2.2",
+  "src": "videos/2.2-zeitmaschine-v2.mp4",
+  "poster": "videos/2.2-zeitmaschine-v2.jpg"
  }
 ]
