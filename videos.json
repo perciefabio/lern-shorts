@@ -110,5 +110,12 @@
   "sub": "BWL II · 1.2",
   "src": "videos/1.2-klopapier-v2.mp4",
   "poster": "videos/1.2-klopapier-v2.jpg"
+ },
+ {
+  "id": "1.2-orchester",
+  "title": "Das Orchester ohne Dirigentin",
+  "sub": "BWL II · 1.2",
+  "src": "videos/1.2-orchester-v2.mp4",
+  "poster": "videos/1.2-orchester-v2.jpg"
  }
 ]
