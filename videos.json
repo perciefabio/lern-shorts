@@ -54,5 +54,12 @@
   "sub": "BWL II · 3.2",
   "src": "videos/3.2-sneaker-v2.mp4",
   "poster": "videos/3.2-sneaker-v2.jpg"
+ },
+ {
+  "id": "4.1-taco",
+  "title": "Toni ist pleite",
+  "sub": "BWL II · 4.1",
+  "src": "videos/4.1-taco-v2.mp4",
+  "poster": "videos/4.1-taco-v2.jpg"
  }
 ]
