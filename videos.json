@@ -4,87 +4,13 @@
   "title": "Betriebsstoffe oder Hilfsstoffe?",
   "sub": "BWL II · 3.1",
   "src": "videos/3.1-stoffe.mp4",
-  "poster": "videos/3.1-stoffe.jpg",
-  "quiz": {
-   "q": "Was sind Betriebsstoffe? Nenne drei Beispiele.",
-   "a": "Betriebsstoffe gehören zu den <b>Betriebsmitteln</b> und sind <b>Verbrauchsfaktoren</b>: Sie gehen beim erstmaligen Einsatz im Produktionsprozess unter, ohne Bestandteil des Produkts zu werden. Beispiele: <b>Energie, Schmierstoffe, Kühl- und Reinigungsmittel</b>."
-  }
+  "poster": "videos/3.1-stoffe.jpg"
  },
  {
   "id": "1.2-eis",
   "title": "Wer gehört zur Kette?",
   "sub": "BWL II · 1.2",
-  "src": "videos/1.2-eis.mp4",
-  "poster": "videos/1.2-eis.jpg",
-  "quiz": {
-   "q": "Gehören Kunden oder Konkurrenten zur Wertschöpfungskette? Begründe.",
-   "a": "Die <b>Kunden</b>. Die Wertschöpfungskette reicht vom <b>Rohstofflieferanten</b> über <b>Zulieferer</b> und <b>Hersteller</b> bis zum <b>Endkunden</b>. Konkurrenten gehören nicht dazu."
-  }
- },
- {
-  "id": "2.2-rakete",
-  "title": "Mira, Bolt und die Schrauben",
-  "sub": "BWL II · 2.2",
-  "src": "videos/2.2-rakete.mp4",
-  "poster": "videos/2.2-rakete.jpg",
-  "quiz": {
-   "q": "Nenne strategische Beschaffungsaufgaben. Warum gehört die Bestellmengenplanung nicht dazu?",
-   "a": "Strategische Beschaffung gestaltet die <b>Rahmenbedingungen</b> der operativen Beschaffung: Auswahl der <b>Beschaffungsmärkte</b>, <b>Anzahl der Lieferantenbeziehungen</b>, <b>zeitliche Bereitstellung</b>, <b>Ort der Wertschöpfung</b>, Lieferantenanalyse, Verhandlungen, Lieferantenauswahl und Lieferantenmanagement. Die <b>Bestellmengenplanung</b> ist eine <b>operative</b> Aufgabe der Materialdisposition."
-  }
- },
- {
-  "id": "2.2-zeitmaschine",
-  "title": "Ein Teil, kein Lager",
-  "sub": "BWL II · 2.2",
-  "src": "videos/2.2-zeitmaschine.mp4",
-  "poster": "videos/2.2-zeitmaschine.jpg",
-  "quiz": {
-   "q": "Wann wird die Einzelbeschaffung genutzt, und warum ist kaum Zeitüberbrückung nötig?",
-   "a": "Bei <b>nicht wiederkehrenden Bedarfen</b>, z. B. für <b>Prototypen</b>, <b>spezielle Ersatzteile</b> oder <b>Investitionsgüter wie Maschinen</b>. Eine Zeitüberbrückung ist kaum oder gar nicht nötig, weil eine <b>direkte Verwendung</b> vorgesehen ist. Gegensatz: <b>produktionssynchrone Beschaffung</b> (Just in Time) bei wiederkehrendem Bedarf."
-  }
- },
- {
-  "id": "2.2-burg",
-  "title": "Die belagerte Burg",
-  "sub": "BWL II · 2.2",
-  "src": "videos/2.2-burg.mp4",
-  "poster": "videos/2.2-burg.jpg",
-  "quiz": {
-   "q": "Wann sollte eine Vorratsbeschaffung gewählt werden, und welche Vorteile bietet das Lager?",
-   "a": "Wenn sich <b>Materialbeschaffung und Materialverbrauch nicht exakt aufeinander abstimmen lassen</b> oder dies zu <b>unverhältnismäßigen Kosten</b> führen würde. Vorteile: <b>schnelle, unkomplizierte und sichere</b> Versorgung der Produktion, <b>Ausgleich von Schwankungen</b> im Materialfluss, <b>geringere Versorgungsrisiken</b>, man kann auf <b>sinkende Preise warten</b>."
-  }
- },
- {
-  "id": "2.3-kaese",
-  "title": "Heidis teurer Käse",
-  "sub": "BWL II · 2.3",
-  "src": "videos/2.3-kaese.mp4",
-  "poster": "videos/2.3-kaese.jpg",
-  "quiz": {
-   "q": "Wie berechnest du den Lagerzinssatz? Nenne beide Schreibweisen.",
-   "a": "Lagerzinssatz = <b>Bankzinssatz × durchschnittliche Lagerdauer : 360</b> oder Lagerzinssatz = <b>Bankzinssatz : Umschlagshäufigkeit</b>. Beispiel: 5 % × 120 : 360 = <b>1,67 %</b>."
-  }
- },
- {
-  "id": "2.3-piraten",
-  "title": "Rosa und die drei Truhen",
-  "sub": "BWL II · 2.3",
-  "src": "videos/2.3-piraten.mp4",
-  "poster": "videos/2.3-piraten.jpg",
-  "quiz": {
-   "q": "Aus welchen drei Bestandteilen setzen sich die Beschaffungskosten zusammen?",
-   "a": "Beschaffungskosten = <b>Einkaufsvolumen + Bestellkosten + Lagerhaltungskosten</b>. Das Einkaufsvolumen ist der an den Lieferanten zu zahlende Rechnungsbetrag (Preis je Mengeneinheit × Gesamtmenge)."
-  }
- },
- {
-  "id": "3.2-sneaker",
-  "title": "Sneaker aus der Wüste",
-  "sub": "BWL II · 3.2",
-  "src": "videos/3.2-sneaker.mp4",
-  "poster": "videos/3.2-sneaker.jpg",
-  "quiz": {
-   "q": "Nach welchen drei Aspekten lassen sich Produktionsverfahren unterscheiden?",
-   "a": "Nach der <b>Anzahl der produzierten Produkte</b> (Einzel- bis Massenfertigung), nach der <b>Organisation</b> des Produktionsprozesses (Fließ- oder Werkstattfertigung) und nach der <b>Ortsunabhängigkeit</b> des Produktionsprozesses."
-  }
+  "src": "videos/1.2-eis-v2.mp4",
+  "poster": "videos/1.2-eis-v2.jpg"
  }
 ]
