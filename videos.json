@@ -243,5 +243,12 @@
   "sub": "BWL II · 3.1",
   "src": "videos/3.1-nudeln-v2.mp4",
   "poster": "videos/3.1-nudeln-v2.jpg"
+ },
+ {
+  "id": "2.2-blumen",
+  "title": "Lenas Blumen aus nah und fern",
+  "sub": "BWL II · 2.2",
+  "src": "videos/2.2-blumen-v2.mp4",
+  "poster": "videos/2.2-blumen-v2.jpg"
  }
 ]
