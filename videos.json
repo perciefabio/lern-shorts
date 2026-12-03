@@ -166,5 +166,12 @@
   "sub": "BWL II · 1.1",
   "src": "videos/1.1-kerzen-v2.mp4",
   "poster": "videos/1.1-kerzen-v2.jpg"
+ },
+ {
+  "id": "1.2-stillepost",
+  "title": "Stille Post mit vier Firmen",
+  "sub": "BWL II · 1.2",
+  "src": "videos/1.2-stillepost-v2.mp4",
+  "poster": "videos/1.2-stillepost-v2.jpg"
  }
 ]
