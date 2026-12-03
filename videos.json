@@ -173,5 +173,12 @@
   "sub": "BWL II · 1.2",
   "src": "videos/1.2-stillepost-v2.mp4",
   "poster": "videos/1.2-stillepost-v2.jpg"
+ },
+ {
+  "id": "1.2-skate",
+  "title": "Ellas Skateboard und drei Ströme",
+  "sub": "BWL II · 1.2",
+  "src": "videos/1.2-skate-v2.mp4",
+  "poster": "videos/1.2-skate-v2.jpg"
  }
 ]
