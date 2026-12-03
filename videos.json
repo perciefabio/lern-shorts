@@ -257,5 +257,12 @@
   "sub": "BWL II · 3.2",
   "src": "videos/3.2-joghurt-v2.mp4",
   "poster": "videos/3.2-joghurt-v2.jpg"
+ },
+ {
+  "id": "3.2-waschmaschine",
+  "title": "Heute blau, morgen weiß",
+  "sub": "BWL II · 3.2",
+  "src": "videos/3.2-waschmaschine-v2.mp4",
+  "poster": "videos/3.2-waschmaschine-v2.jpg"
  }
 ]
