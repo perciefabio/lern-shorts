@@ -180,5 +180,12 @@
   "sub": "BWL II · 1.2",
   "src": "videos/1.2-skate-v2.mp4",
   "poster": "videos/1.2-skate-v2.jpg"
+ },
+ {
+  "id": "1.2-industrie",
+  "title": "Das Bauteil, das seinen Weg kennt",
+  "sub": "BWL II · 1.2",
+  "src": "videos/1.2-industrie-v2.mp4",
+  "poster": "videos/1.2-industrie-v2.jpg"
  }
 ]
