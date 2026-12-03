@@ -187,5 +187,12 @@
   "sub": "BWL II · 1.2",
   "src": "videos/1.2-industrie-v2.mp4",
   "poster": "videos/1.2-industrie-v2.jpg"
+ },
+ {
+  "id": "2.1-glaettung",
+  "title": "Bea und die Croissant-Formel",
+  "sub": "BWL II · 2.1",
+  "src": "videos/2.1-glaettung-v2.mp4",
+  "poster": "videos/2.1-glaettung-v2.jpg"
  }
 ]
