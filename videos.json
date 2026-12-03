@@ -124,5 +124,12 @@
   "sub": "BWL II · 1.2",
   "src": "videos/1.2-peitsche-v2.mp4",
   "poster": "videos/1.2-peitsche-v2.jpg"
+ },
+ {
+  "id": "2.1-zoo",
+  "title": "Heu, Fische und ein Panda",
+  "sub": "BWL II · 2.1",
+  "src": "videos/2.1-zoo-v2.mp4",
+  "poster": "videos/2.1-zoo-v2.jpg"
  }
 ]
