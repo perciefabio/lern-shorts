@@ -145,5 +145,12 @@
   "sub": "BWL II · 2.2",
   "src": "videos/2.2-motor-v2.mp4",
   "poster": "videos/2.2-motor-v2.jpg"
+ },
+ {
+  "id": "1.1-rudern",
+  "title": "Das Boot, das im Kreis fährt",
+  "sub": "BWL II · 1.1",
+  "src": "videos/1.1-rudern-v2.mp4",
+  "poster": "videos/1.1-rudern-v2.jpg"
  }
 ]
