@@ -285,5 +285,12 @@
   "sub": "BWL II · 1.2",
   "src": "videos/1.2-handy-v2.mp4",
   "poster": "videos/1.2-handy-v2.jpg"
+ },
+ {
+  "id": "2.2-dual",
+  "title": "Zwei Lieferanten für ein Display",
+  "sub": "BWL II · 2.2",
+  "src": "videos/2.2-dual-v2.mp4",
+  "poster": "videos/2.2-dual-v2.jpg"
  }
 ]
