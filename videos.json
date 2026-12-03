@@ -271,5 +271,12 @@
   "sub": "BWL II · 3.2",
   "src": "videos/3.2-stuehle-v2.mp4",
   "poster": "videos/3.2-stuehle-v2.jpg"
+ },
+ {
+  "id": "2.1-kantine",
+  "title": "Dreitausend Eier für die Kantine",
+  "sub": "BWL II · 2.1",
+  "src": "videos/2.1-kantine-v2.mp4",
+  "poster": "videos/2.1-kantine-v2.jpg"
  }
 ]
