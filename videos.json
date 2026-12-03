@@ -138,5 +138,12 @@
   "sub": "BWL II · 2.2",
   "src": "videos/2.2-global-v2.mp4",
   "poster": "videos/2.2-global-v2.jpg"
+ },
+ {
+  "id": "2.2-motor",
+  "title": "Leo und der eine Motor",
+  "sub": "BWL II · 2.2",
+  "src": "videos/2.2-motor-v2.mp4",
+  "poster": "videos/2.2-motor-v2.jpg"
  }
 ]
