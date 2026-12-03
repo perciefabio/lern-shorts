@@ -250,5 +250,12 @@
   "sub": "BWL II · 2.2",
   "src": "videos/2.2-blumen-v2.mp4",
   "poster": "videos/2.2-blumen-v2.jpg"
+ },
+ {
+  "id": "3.2-joghurt",
+  "title": "Ein Anzug, zehntausend Joghurts",
+  "sub": "BWL II · 3.2",
+  "src": "videos/3.2-joghurt-v2.mp4",
+  "poster": "videos/3.2-joghurt-v2.jpg"
  }
 ]
