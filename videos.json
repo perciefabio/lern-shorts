@@ -278,5 +278,12 @@
   "sub": "BWL II · 2.1",
   "src": "videos/2.1-kantine-v2.mp4",
   "poster": "videos/2.1-kantine-v2.jpg"
+ },
+ {
+  "id": "1.2-handy",
+  "title": "Vom Sand zum Smartphone",
+  "sub": "BWL II · 1.2",
+  "src": "videos/1.2-handy-v2.mp4",
+  "poster": "videos/1.2-handy-v2.jpg"
  }
 ]
