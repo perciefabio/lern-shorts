@@ -159,5 +159,12 @@
   "sub": "BWL II · 1.1",
   "src": "videos/1.1-bilanz-v2.mp4",
   "poster": "videos/1.1-bilanz-v2.jpg"
+ },
+ {
+  "id": "1.1-kerzen",
+  "title": "Linas Kerzen und die leere Kasse",
+  "sub": "BWL II · 1.1",
+  "src": "videos/1.1-kerzen-v2.mp4",
+  "poster": "videos/1.1-kerzen-v2.jpg"
  }
 ]
