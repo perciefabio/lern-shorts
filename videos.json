@@ -236,5 +236,12 @@
   "sub": "BWL II · 3.1",
   "src": "videos/3.1-pizza-v2.mp4",
   "poster": "videos/3.1-pizza-v2.jpg"
+ },
+ {
+  "id": "3.1-nudeln",
+  "title": "Zwei Nudelfabriken",
+  "sub": "BWL II · 3.1",
+  "src": "videos/3.1-nudeln-v2.mp4",
+  "poster": "videos/3.1-nudeln-v2.jpg"
  }
 ]
