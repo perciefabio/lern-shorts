@@ -383,5 +383,12 @@
   "sub": "BWL II · 1.1",
   "src": "videos/1.1-10-v2.mp4",
   "poster": "videos/1.1-10-v2.jpg"
+ },
+ {
+  "id": "2.2-10",
+  "title": "Ein Fischer, fünf Serviettenhändler",
+  "sub": "BWL II · 2.2",
+  "src": "videos/2.2-10-v2.mp4",
+  "poster": "videos/2.2-10-v2.jpg"
  }
 ]
