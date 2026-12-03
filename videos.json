@@ -264,5 +264,12 @@
   "sub": "BWL II · 3.2",
   "src": "videos/3.2-waschmaschine-v2.mp4",
   "poster": "videos/3.2-waschmaschine-v2.jpg"
+ },
+ {
+  "id": "3.2-stuehle",
+  "title": "Zwei Stuhlfabriken",
+  "sub": "BWL II · 3.2",
+  "src": "videos/3.2-stuehle-v2.mp4",
+  "poster": "videos/3.2-stuehle-v2.jpg"
  }
 ]
