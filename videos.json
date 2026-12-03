@@ -306,5 +306,12 @@
   "sub": "BWL II · 2.3",
   "src": "videos/2.3-farbe-v2.mp4",
   "poster": "videos/2.3-farbe-v2.jpg"
+ },
+ {
+  "id": "2.3-kurven",
+  "title": "Zwei Kurven, ein Optimum",
+  "sub": "BWL II · 2.3",
+  "src": "videos/2.3-kurven-v2.mp4",
+  "poster": "videos/2.3-kurven-v2.jpg"
  }
 ]
