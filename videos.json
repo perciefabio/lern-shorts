@@ -201,5 +201,12 @@
   "sub": "BWL II · 2.3",
   "src": "videos/2.3-bestaende-v2.mp4",
   "poster": "videos/2.3-bestaende-v2.jpg"
+ },
+ {
+  "id": "2.3-weinkeller",
+  "title": "Opa Pauls Weinkeller",
+  "sub": "BWL II · 2.3",
+  "src": "videos/2.3-weinkeller-v2.mp4",
+  "poster": "videos/2.3-weinkeller-v2.jpg"
  }
 ]
