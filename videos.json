@@ -229,5 +229,12 @@
   "sub": "BWL II · 3.1",
   "src": "videos/3.1-roboter-v2.mp4",
   "poster": "videos/3.1-roboter-v2.jpg"
+ },
+ {
+  "id": "3.1-pizza",
+  "title": "Ginos Ofen und das Mehl",
+  "sub": "BWL II · 3.1",
+  "src": "videos/3.1-pizza-v2.mp4",
+  "poster": "videos/3.1-pizza-v2.jpg"
  }
 ]
